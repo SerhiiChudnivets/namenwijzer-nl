@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"EqNxR-rpFSmBkR24lBmeChtk4jH08ySpZUzZkRQYsWY\" />\n<link rel=\"canonical\" href=\"https://namenwijzer.nl/meisjesnamen/amira\">\n<link rel=\"alternate\" hreflang=\"nl-NL\" href=\"https://namenwijzer.nl/meisjesnamen/amira\">\n<link rel=\"alternate\" hreflang=\"nl\" href=\"https://namenwijzer.nl/meisjesnamen/amira\">\n<link rel=\"alternate\" hreflang=\"x-default\" href=\"https://namenwijzer.nl/meisjesnamen/amira\">\n\n",
   "template": "tupchiy",
   "language_code": "nl",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -376,8 +376,8 @@
     }
   ],
   "url": "namenwijzer.nl",
-  "_generated_at": "2026-12-08T08:39:05.177Z",
+  "_generated_at": "2026-12-08T09:13:33.978Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-08T08:39:05.902Z",
-  "_deploy_trigger": "3dagu6"
+  "_last_deploy": "2026-12-08T09:13:34.714Z",
+  "_deploy_trigger": "ctdtmt"
 }
